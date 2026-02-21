@@ -1,0 +1,6 @@
+fr: Bonjour, comment vas tu ?
+en: Hello, how are you?
+fr: bien, merci.
+en: Thanks very much.
+fr: Voici ce que peut générer ce script.
+en: Here's what this script can generate.

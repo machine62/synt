@@ -1,0 +1,7 @@
+TTS==0.22.0
+transformers==4.33.2
+pydub
+numpy==1.26.4
+pandas==1.5.3
+scipy==1.11.4
+gruut[de,es,fr]==2.2.3
